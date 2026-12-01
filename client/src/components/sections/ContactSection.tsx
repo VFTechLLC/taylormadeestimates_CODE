@@ -15,7 +15,7 @@ import emailjs from "@emailjs/browser";
 const EMAILJS_SERVICE_ID = "service_s39hy1t";
 const EMAILJS_NOTIFICATION_TEMPLATE = "template_nas4u9j"; // → Melissa
 const EMAILJS_AUTOREPLY_TEMPLATE = "template_lhuraln";    // → Customer
-const EMAILJS_PUBLIC_KEY = "7MAUXrwDQPGPtsq58";
+const EMAILJS_PUBLIC_KEY = "ZzcY_G325nWSsRwhG";
 
 const lossTypeOptions = [
   "Water Mitigation",
